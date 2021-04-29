@@ -45,27 +45,27 @@ Camper is in the Homepage.
 
 -------------------------------------
 
-# Use Case: Send Mail to Camper.
+# Use Case: Add Class/Remove Class.
 
-**Actors**: Camper
+**Actors**: Student
 
 **Scope**: Software system
 
-**Purpose**: A camper needs to send email to another camper so that he/she can arrange a booking or gain more information about desired camp.
+**Purpose**: A student needs to add or remove a class that wants to attend.
 
 **Type**: Primary
 
-**Overview**: After navigating to another camper's page, a camper can choose to send email to the particular camper.
+**Overview**: After navigating to the student dashboard, a student can add or remove the class they want.
 
 ## Typical course of events:
 
 
 | Actor Action | System Response |
 |:--------------|:----------------|
-| 1. Camper navigates to a Campground page.
-| 2. Camper clicks on the author’s profile link next to "Submitted by". | 3. System redirects to author’s profile page. ||
-| 3. Camper clicks on "Mail Camper" link/button.| 4. System redirects to "Send Mail" page with a form for submitting mail. 
-| 5. Camper fills up the text field and clicks on "Send".|
+| 1. The student navigates to the student dashboard. 
+| 2. Student clicks on the Available Course list next to "Personal Information". | 3. The system redirects to the Course List page. ||
+| 3. Student clicks on "Add Course" link/button.| 4. System redirects to the "Course List" page with a pop up saying "The course has been added". 
+| 5. Student add next courses.|
 
 
 
