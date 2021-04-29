@@ -1,8 +1,8 @@
-# Use Case: View Demographic Information about Specific Campground.
+# Use Case: View Student and Faculty's Information.
 
-**Actors**: Camper
+**Actors**: Teacher,Student
 
-**Scope**: Software system
+**Scope**: A software system
 
 **Purpose**: A camper needs to visit a camp’s page and view its price, location, description and weather information, so that he/she can decide if the camp would be an ideal choice.
 
