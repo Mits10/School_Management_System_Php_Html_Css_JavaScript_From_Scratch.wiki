@@ -88,37 +88,37 @@ Camper is logged in.
 
 -------------------------------------
 
-# Use case name: Create camp.
+# Use case name: Create class & Delete class.
 
-**Actor:** Camper (User).
+**Actor:** Teacher.
 
 **Scope:** Software System.
 
-**Purpose:** A camper needs to create a campground page which place he have visited to share the information to the web app.
+**Purpose:** A teacher needs to create a course in which place he wants to teach.
 
 **Type:** Primary.
 
-**Overview:** After navigating to the profile or homepage, camper can choose the create camp option to create a camp page.
+**Overview:** After navigating to the profile or homepage, the teacher can choose the create course option to create a course.
 
 ## Typical course event:
 | Actor’s Action | System Response |
 |---|---|
-| 1. Actor selects the option ‘create camp’. ||
+| 1. Actor selects the option ‘create course’. ||
 || 2. System gives the place to write information. |
 | 3. Actor enters all the required information. ||
 | 4. Actor saves the information. ||
 || 5. System adds the information to the database. |
-|| 6. System gives confirmation to the actor and shows the page. |
-| 7. Actor receives confirmation and the created page. ||
+|| 6. System gives confirmation to the actor. |
+| 7. Actor receives confirmation and the course is created. ||
 
 ## Exception:
 User not logged in or network error.
 
 ## Pre-condition:
-User is in the campground home page or profile page.
+User is in the user home page or profile page.
 
 ## Post-condition:
-* **Successful:** Redirect to the specific campground page with a success flash message.
+* **Successful:** Redirect to the specific user profile page with a success flash message.
 * **Unsuccessful:** Redirect with an error flash message.
 * **Exception:** Stays on the same page.
 
